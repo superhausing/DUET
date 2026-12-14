@@ -1,0 +1,49 @@
+{
+  "dataset": "ACM",
+  "samples": 3025,
+  "methods": [
+    "alpc",
+    "emvgclg",
+    "fdagf",
+    "fpmvs",
+    "gcfagg",
+    "lmvsc",
+    "rcagl",
+    "scmvc",
+    "smvsc"
+  ],
+  "identical_partitions_up_to_label_permutation": true,
+  "canonical_partition_sha256": "d3917fd7239e7dda9e9d5d94b0e3f4d7c171dc2ad4de8d5d8dec53e622178976",
+  "minimum_pairwise_NMI": 1.0,
+  "cluster_sizes": [
+    1027,
+    1199,
+    799
+  ],
+  "true_class_sizes": [
+    1061,
+    965,
+    999
+  ],
+  "contingency_rows_true_columns_canonical": [
+    [
+      518,
+      538,
+      5
+    ],
+    [
+      179,
+      2,
+      784
+    ],
+    [
+      330,
+      659,
+      10
+    ]
+  ],
+  "optimally_matched_samples": 1961,
+  "ACC": 64.82644628099173,
+  "majority_percent": 35.074380165289256,
+  "interpretation": "Nine default-consensus methods produce exactly the same nontrivial three-cluster partition. The repeated score is not a majority-class collapse. This output audit does not identify a unique causal mechanism for convergence."
+}

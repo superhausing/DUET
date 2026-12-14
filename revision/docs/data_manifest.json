@@ -1,0 +1,284 @@
+[
+ {
+  "dataset": "100Leaves",
+  "archive_path": "data/npz/100Leaves.npz",
+  "bytes": 2471606,
+  "sha256": "d2dca20c55e9f7f2d859148725351211519d5f0668fb0684a8702aea594c9b75"
+ },
+ {
+  "dataset": "3Sources",
+  "archive_path": "data/npz/3Sources.npz",
+  "bytes": 13872726,
+  "sha256": "4d9c7ead355b12f9d73da03c577ee3fa126c1e114d925d258f1a028124850f0d"
+ },
+ {
+  "dataset": "ACM",
+  "archive_path": "data/npz/ACM.npz",
+  "bytes": 264894642,
+  "sha256": "d81604cc9e8ec812574c4720f87fcaf92b7aa594665faeee4a1975c46eeec5cd"
+ },
+ {
+  "dataset": "BBC",
+  "archive_path": "data/npz/BBC.npz",
+  "bytes": 102159602,
+  "sha256": "debcad34c36e1996fd0256e25bcc5b4bde8b3878fcd486b51d91b8a0794ed65e"
+ },
+ {
+  "dataset": "BBCSport",
+  "archive_path": "data/npz/BBCSport.npz",
+  "bytes": 27797194,
+  "sha256": "1ad598d008686be57207cae9278a193ab358c15246fadc5b71d5ffb018841e50"
+ },
+ {
+  "dataset": "BDGP",
+  "archive_path": "data/npz/BDGP.npz",
+  "bytes": 36600970,
+  "sha256": "be834a94303faf1fefb2c052628fec1d6e8e1d6a95c2f032fbd20ab31ff5957a"
+ },
+ {
+  "dataset": "CCV",
+  "archive_path": "data/npz/CCV.npz",
+  "bytes": 3306430,
+  "sha256": "076e0bd1c64aa3bf569b9808f6e363ec5a69924dcdb1345b3583ba51e8cea841"
+ },
+ {
+  "dataset": "CIFAR10",
+  "archive_path": "data/npz/CIFAR10.npz",
+  "bytes": 1434001206,
+  "sha256": "14929e3800642511ac560e653f60649a214c02bfbecae0dc9495774ef2f977dc"
+ },
+ {
+  "dataset": "COIL20",
+  "archive_path": "data/npz/COIL20.npz",
+  "bytes": 127631286,
+  "sha256": "ad7af75735adc88a54d5d2e41396771ccae4d8472c32431aec1882d729bfebc3"
+ },
+ {
+  "dataset": "CUB",
+  "archive_path": "data/npz/CUB.npz",
+  "bytes": 6360970,
+  "sha256": "67d13a08355566f9b77dc286e9916373e3947d60abe5d70302588e70086e088d"
+ },
+ {
+  "dataset": "Caltech101-20",
+  "archive_path": "data/npz/Caltech101-20.npz",
+  "bytes": 71906410,
+  "sha256": "c742def72aabb20ca1f8917e0474a003f6aa2919f8491d9d7409b620fd19f349"
+ },
+ {
+  "dataset": "Caltech101-7",
+  "archive_path": "data/npz/Caltech101-7.npz",
+  "bytes": 44422378,
+  "sha256": "324ba4f929c0b7f435b64edf9b13564240a34644cd6ab047832f7134e8b1dfa1"
+ },
+ {
+  "dataset": "CiteSeer",
+  "archive_path": "data/npz/CiteSeer.npz",
+  "bytes": 185896906,
+  "sha256": "1de50dbddd3ec66af56ed4b41274860f31265d843d5fd61f80537c3eaf42cd55"
+ },
+ {
+  "dataset": "Cora",
+  "archive_path": "data/npz/Cora.npz",
+  "bytes": 206979298,
+  "sha256": "dbc82eb9b7e3608cedd3ec14156cda04f8590bd5e6da95bb1bc9f2304cc3c7a0"
+ },
+ {
+  "dataset": "DBLP",
+  "archive_path": "data/npz/DBLP.npz",
+  "bytes": 405896178,
+  "sha256": "4e9c13a275c170ea84a5623605b517fea88a2483c68f8a216c1ca59859f240cb"
+ },
+ {
+  "dataset": "Dermatology",
+  "archive_path": "data/npz/Dermatology.npz",
+  "bytes": 101210,
+  "sha256": "1bc8d61f185633900c58a9af7a2e20eb055dcc49340517a620bedd181205027e"
+ },
+ {
+  "dataset": "ESP-Game",
+  "archive_path": "data/npz/ESP-Game.npz",
+  "bytes": 17740426,
+  "sha256": "924e3608d326f37c08bec72f34119db271320a6d33869bf6b12adf598e6cac4c"
+ },
+ {
+  "dataset": "Flower17",
+  "archive_path": "data/npz/Flower17.npz",
+  "bytes": 103590630,
+  "sha256": "af0d39198e7357f975fa68abc01beb60f03ba1a09d72880f3ef9735e20e39d59"
+ },
+ {
+  "dataset": "Handwritten",
+  "archive_path": "data/npz/Handwritten.npz",
+  "bytes": 10401914,
+  "sha256": "4bd7d07fb7e152271fffd2f13a09d19c5eed87107cfb06ae8b16f64d9c84de65"
+ },
+ {
+  "dataset": "Hdigit",
+  "archive_path": "data/npz/Hdigit.npz",
+  "bytes": 83280970,
+  "sha256": "72d715701844985f763f0d7581f95392c38d40dba7145255a6b38c0be0cafcc1"
+ },
+ {
+  "dataset": "LandUse-21",
+  "archive_path": "data/npz/LandUse-21.npz",
+  "bytes": 2017206,
+  "sha256": "67d5a8635b7d11aa6487af1bb4b0e262eebeb5644e6de1142ba1998a40e955b0"
+ },
+ {
+  "dataset": "MFeat",
+  "archive_path": "data/npz/MFeat.npz",
+  "bytes": 5072970,
+  "sha256": "6789e20571b6183a735da0b5489fc414f49a6b20f070786fada7f9ca3c378c75"
+ },
+ {
+  "dataset": "MNIST-10k",
+  "archive_path": "data/npz/MNIST-10k.npz",
+  "bytes": 5601206,
+  "sha256": "7c41fa125e91c814dcf5e6aabce58a3b4091f6570809393a925a772751b1c913"
+ },
+ {
+  "dataset": "MSRCv1",
+  "archive_path": "data/npz/MSRCv1.npz",
+  "bytes": 2728318,
+  "sha256": "f92e180f02f3aee6a845959695e3b351ade3676781712c3e723aacd3c6c2fb6b"
+ },
+ {
+  "dataset": "Movies",
+  "archive_path": "data/npz/Movies.npz",
+  "bytes": 16176242,
+  "sha256": "c1f4c9d0a2c6a1265a014accf9f7d01a9da8512dd83d0b92110b7182392fada1"
+ },
+ {
+  "dataset": "NGs",
+  "archive_path": "data/npz/NGs.npz",
+  "bytes": 24005206,
+  "sha256": "74f9f2c377fa34bc2e6e98ae9f3a3213ef46e6d57269325a109306c1f8ae031c"
+ },
+ {
+  "dataset": "NTU2012",
+  "archive_path": "data/npz/NTU2012.npz",
+  "bytes": 98910890,
+  "sha256": "5abdfb405eb055950bf2d160ba982a41aab6c2fc7d5dfa96a491af4524253077"
+ },
+ {
+  "dataset": "NUS-WIDE",
+  "archive_path": "data/npz/NUS-WIDE.npz",
+  "bytes": 12193678,
+  "sha256": "66000184345c9ad68d7f815302a5425161e173504a8d1d8e5ff3db51c3c8e6db"
+ },
+ {
+  "dataset": "ORL",
+  "archive_path": "data/npz/ORL.npz",
+  "bytes": 45284406,
+  "sha256": "7c7be654592742a86164d69409fdbd22a2b746b822d4deee1d204b3e51ef46e6"
+ },
+ {
+  "dataset": "OutdoorScene",
+  "archive_path": "data/npz/OutdoorScene.npz",
+  "bytes": 26859938,
+  "sha256": "f0b5f8de55ccda4d41362a615936e823f852ca84f997ea0010c0c3dececa887f"
+ },
+ {
+  "dataset": "PIE",
+  "archive_path": "data/npz/PIE.npz",
+  "bytes": 5550006,
+  "sha256": "e5689162302ae356b412bbcca3f11e0748a5e5761744c8305888b414b0261c56"
+ },
+ {
+  "dataset": "Prokaryotic",
+  "archive_path": "data/npz/Prokaryotic.npz",
+  "bytes": 3681886,
+  "sha256": "61b79a320aa1e9341eefab2421be2bb8b7f1d4f4d6f56e87d0fabb62c2e8d50f"
+ },
+ {
+  "dataset": "ProteinFold",
+  "archive_path": "data/npz/ProteinFold.npz",
+  "bytes": 1807734,
+  "sha256": "79a8af9d7bce85a6bc467ab3391638ac31b45b94bb5ec2bf169f157c6b2022c8"
+ },
+ {
+  "dataset": "QMNIST-120k",
+  "archive_path": "data/npz/QMNIST-120k.npz",
+  "bytes": 496801206,
+  "sha256": "115e86294126bd380703a58c0157fbad6cd9c6d6e1e3fc7847fb8d4eade9e22b"
+ },
+ {
+  "dataset": "RGBD_NYU",
+  "archive_path": "data/npz/RGBD_NYU.npz",
+  "bytes": 27230578,
+  "sha256": "e04a7595f81d204bcb431e80d296167798117663283dfd589f082bc7a56a4918"
+ },
+ {
+  "dataset": "Reuters-1500",
+  "archive_path": "data/npz/Reuters-1500.npz",
+  "bytes": 1292737678,
+  "sha256": "2d007954162ecc2af3d89218a7dcef4e4cd7f907ec77548aae23c9e5bc969670"
+ },
+ {
+  "dataset": "Scene-15",
+  "archive_path": "data/npz/Scene-15.npz",
+  "bytes": 4306806,
+  "sha256": "a27e47bb29b779c4c7732e53f442a4355e07af84217ff416beb5c8c3bf61b2f0"
+ },
+ {
+  "dataset": "Twitter-football",
+  "archive_path": "data/npz/Twitter-football.npz",
+  "bytes": 49027262,
+  "sha256": "d5e35081b2ba3de9258e14913abe1c9408b989f1d5de5d2c088e73baab57e3dc"
+ },
+ {
+  "dataset": "Twitter-olympics",
+  "archive_path": "data/npz/Twitter-olympics.npz",
+  "bytes": 108686270,
+  "sha256": "1320e8bb152590819f43009c5b2d46f6c19ec6792cc41bd18b489d8ff9de5ebc"
+ },
+ {
+  "dataset": "Twitter-politicsie",
+  "archive_path": "data/npz/Twitter-politicsie.npz",
+  "bytes": 51684798,
+  "sha256": "1d23981586e44bf95b72649ce95342f7235de74e1689196e0f6008e1df601a91"
+ },
+ {
+  "dataset": "Twitter-politicsuk",
+  "archive_path": "data/npz/Twitter-politicsuk.npz",
+  "bytes": 96794974,
+  "sha256": "7febeba9a14c64e57e6826f4db32ee69a0b058b6b5f8736b2ff39db2a323635a"
+ },
+ {
+  "dataset": "VOC2007",
+  "archive_path": "data/npz/VOC2007.npz",
+  "bytes": 41216074,
+  "sha256": "5e9c473e5a8e2690bc2e101b57941edb7100de9353cde2141a843d2e1fcb6122"
+ },
+ {
+  "dataset": "WebKB",
+  "archive_path": "data/npz/WebKB.npz",
+  "bytes": 40704098,
+  "sha256": "47430afa508790590839cdf04d1576fab3ae134f2586bb0f03a461630406f6cf"
+ },
+ {
+  "dataset": "Wikipedia",
+  "archive_path": "data/npz/Wikipedia.npz",
+  "bytes": 3187962,
+  "sha256": "beaabedaf4c7ff1a69e36f3c92b99b69503d7fc4e91bb87124185cfa9a088f06"
+ },
+ {
+  "dataset": "Yale",
+  "archive_path": "data/npz/Yale.npz",
+  "bytes": 18680526,
+  "sha256": "a9ad6ac3e1ba356611255e019f47b50b43625beb2b151c4a271e032e13a7d071"
+ },
+ {
+  "dataset": "YaleB",
+  "archive_path": "data/npz/YaleB.npz",
+  "bytes": 65287206,
+  "sha256": "eaba7754dc092a412c43e88c1c1bf055508e4ebada582758ae867d545b86411d"
+ },
+ {
+  "dataset": "Youtube",
+  "archive_path": "data/npz/Youtube.npz",
+  "bytes": 68993914,
+  "sha256": "9018e19feda33fc49fff1437bdb34ca1a83a20056379b04d413e6414ae275c33"
+ }
+]

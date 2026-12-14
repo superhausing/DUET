@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+data/
+*.npz
+*.mat
+.pytest_cache/
+.DS_Store
+revision/raw/
+revision/external/
+data/
+!revision/tables/
+*.aux
+*.log
+*.out
+!baselines/octave/udbgl/udbgl_derm_fista.mat
+cache/

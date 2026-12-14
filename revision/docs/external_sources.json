@@ -1,0 +1,116 @@
+[
+ {
+  "name": "MvAGC",
+  "commit": "56a08e8afa7347cf7ef9dbb81714e932f21235b1",
+  "remote": "https://github.com/sckangz/MvAGC.git"
+ },
+ {
+  "name": "MVCAN",
+  "commit": "2ed5c8a059e6c5a6cd95c2fa0d962daf9558cd54",
+  "remote": "https://github.com/SubmissionsIn/MVCAN.git"
+ },
+ {
+  "name": "SMC",
+  "commit": "7662df17b7c0edd764ad79648773eeea0aec43c7",
+  "remote": "https://github.com/EricliuLiang/SMC.git"
+ },
+ {
+  "name": "COMIC",
+  "commit": "068fa55b0381c4cea2a7befc19a2f45cdd9646b6",
+  "remote": "https://github.com/XLearning-SCU/2019-ICML-COMIC.git"
+ },
+ {
+  "name": "FastMICE",
+  "commit": "7feccc0cd035812e16da78265464838b3c2db282",
+  "remote": "https://github.com/huangdonghere/FastMICE.git"
+ },
+ {
+  "name": "SMVSC",
+  "commit": "30885d612ca9368c54d910875b841ddafd2b3af2",
+  "remote": "https://github.com/Jeaninezpp/SMVSC",
+  "included_python_matlab_files": 11
+ },
+ {
+  "name": "EMVGC-LG",
+  "commit": "ca25d8fae133d708298e4b8cb794aaaf63fb8c4c",
+  "remote": "https://github.com/Tracesource/EMVGC-LG.git",
+  "included_python_matlab_files": 12
+ },
+ {
+  "name": "FDAGF",
+  "commit": "5c5d18bc46f73001d2483252dcb07842fb7dcce1",
+  "remote": "https://github.com/Jeaninezpp/FDAGF",
+  "included_python_matlab_files": 10
+ },
+ {
+  "name": "LMVSC",
+  "commit": "71311ed21c710018e5eb796e5ddcd69f4b51af63",
+  "remote": "https://github.com/sckangz/LMVSC.git",
+  "included_python_matlab_files": 5
+ },
+ {
+  "name": "UDBGL",
+  "commit": "93c1de0513bb7adcba132393940d1dd78346b34b",
+  "remote": "https://github.com/huangdonghere/UDBGL.git",
+  "included_python_matlab_files": 3
+ },
+ {
+  "name": "FMVACC",
+  "commit": "b016a3609812725d7f8ff63ce2bac5a269ec210c",
+  "remote": "https://github.com/wangsiwei2010/NeurIPS22-FMVACC.git",
+  "included_python_matlab_files": 37
+ },
+ {
+  "name": "ALPC",
+  "commit": "c8ddd36f4bc5367d8c7cff26fd4b7384a9673e01",
+  "remote": "https://github.com/whbdmu/ALPC",
+  "included_python_matlab_files": 16
+ },
+ {
+  "name": "RCAGL",
+  "commit": "1a1fa1c866e901ee13f8906cb74fb7c8567fd3c5",
+  "remote": "https://github.com/Tracesource/RCAGL",
+  "included_python_matlab_files": 14
+ },
+ {
+  "name": "MFLVC",
+  "commit": "e13ded7a540bcd3c01800bb438ec06b1a3906b90",
+  "remote": "https://github.com/SubmissionsIn/MFLVC.git",
+  "included_python_matlab_files": 6
+ },
+ {
+  "name": "GCFAgg",
+  "commit": "a0e68cc7448914d8e664a5619344c8283f648958",
+  "remote": "https://github.com/Galaxy922/GCFAggMVC",
+  "included_python_matlab_files": 6
+ },
+ {
+  "name": "SCMVC",
+  "commit": "26963adc4964fb1cc6277fea8d6cfb5152989d37",
+  "remote": "https://github.com/SongwuJob/SCMVC",
+  "included_python_matlab_files": 6
+ },
+ {
+  "name": "SimpleMKKMcodes",
+  "commit": "13afd19e61c9618afcc8eced5d9adc8266abc0da",
+  "remote": "https://github.com/xinwangliu/SimpleMKKMcodes.git"
+ },
+ {
+  "name": "FMGM",
+  "commit": "f3a26530acd6e7c08684001d1c2d29ddde14a20c",
+  "remote": "https://github.com/moetayuko/FMGM",
+  "scope": "Official source retained for original implementation comparison"
+ },
+ {
+  "name": "FMCNOF",
+  "commit": "6f145488b257c07a869a0ae2679c1bcb0f65fa78",
+  "remote": "https://github.com/benyangxjtu/FMCNOF",
+  "scope": "Official source retained for original implementation comparison"
+ },
+ {
+  "name": "FPMVS-CAG",
+  "commit": "0bb9c52cb10b36215995db54cb6b5b2ab19d7bcc",
+  "remote": "https://github.com/wangsiwei2010/FPMVS-CAG.git",
+  "scope": "Official source retained for original implementation comparison"
+ }
+]

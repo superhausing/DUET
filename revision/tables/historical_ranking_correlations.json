@@ -1,0 +1,50 @@
+[
+  {
+    "group": "17 published methods",
+    "methods": [
+      "coem",
+      "fastmice",
+      "emvgclg",
+      "rcagl",
+      "scmvc",
+      "gcfagg",
+      "mflvc",
+      "alpc",
+      "cvsp",
+      "smvsc",
+      "fdagf",
+      "fmvacc",
+      "lmvsc",
+      "fmgm",
+      "fpmvs",
+      "udbgl",
+      "fmcnof"
+    ],
+    "spearman": 0.4926470588235295
+  },
+  {
+    "group": "all 19 entries",
+    "methods": [
+      "duet",
+      "coem",
+      "fastmice",
+      "emvgclg",
+      "rcagl",
+      "scmvc",
+      "gcfagg",
+      "mflvc",
+      "alpc",
+      "cvsp",
+      "smvsc",
+      "fdagf",
+      "fmvacc",
+      "lmvsc",
+      "fmgm",
+      "fpmvs",
+      "udbgl",
+      "fmcnof",
+      "singleview"
+    ],
+    "spearman": 0.5789473684210525
+  }
+]

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duet-mvc"
+version = "1.0.0"
+description = "DUET: Dual-Teacher Agreement Fusion for multi-view clustering"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "scipy>=1.10", "torch>=2.0", "h5py>=3.8"]
+
+[project.optional-dependencies]
+experiments = ["scikit-learn>=1.2", "matplotlib>=3.7", "pytest"]
+
+[tool.setuptools]
+packages = ["duet"]

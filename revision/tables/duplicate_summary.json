@@ -1,0 +1,8 @@
+{
+  "n": 46,
+  "tasks_with_duplicates": 44,
+  "tasks_with_triplicated_original_view": 8,
+  "tasks_with_auto_equal_to_fixed_geometry": 38,
+  "pseudo_views": 736,
+  "unique_pseudo_views": 540
+}
